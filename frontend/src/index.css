@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --color-brand-50: #fef3f2;
+  --color-brand-100: #ffe1de;
+  --color-brand-200: #ffc8c3;
+  --color-brand-300: #ffa39a;
+  --color-brand-400: #ff6f61;
+  --color-brand-500: #f84736;
+  --color-brand-600: #e52b1a;
+  --color-brand-700: #c11f11;
+  --color-brand-800: #a01e12;
+  --color-brand-900: #841f16;
+  --color-brand-950: #480b06;
+
+  --color-surface-50: #f8fafc;
+  --color-surface-100: #f1f5f9;
+  --color-surface-200: #e2e8f0;
+  --color-surface-300: #cbd5e1;
+  --color-surface-400: #94a3b8;
+  --color-surface-500: #64748b;
+  --color-surface-600: #475569;
+  --color-surface-700: #334155;
+  --color-surface-800: #1e293b;
+  --color-surface-900: #0f172a;
+  --color-surface-950: #020617;
+
+  --font-thai: "Noto Sans Thai", "Inter", system-ui, sans-serif;
+
+  --animate-fade-in: fade-in 0.5s ease-out;
+  --animate-slide-up: slide-up 0.4s ease-out;
+  --animate-slide-in: slide-in 0.3s ease-out;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-thai);
+  background: var(--color-surface-50);
+}
+
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  z-index: 1;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 12px !important;
+  padding: 4px !important;
+  box-shadow: var(--shadow-lg) !important;
+}
+
+.leaflet-popup-content {
+  margin: 8px 12px !important;
+  font-family: "Inter", "Noto Sans Thai", system-ui, sans-serif !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+}
+
+.leaflet-popup-content .popup-name {
+  font-weight: 600;
+  font-size: 14px;
+  color: #0f172a;
+  margin-bottom: 2px;
+}
+
+.leaflet-popup-content .popup-category {
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+.leaflet-popup-content .popup-rating {
+  font-size: 12px;
+  color: #f59e0b;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #f84736 0%, #ff6f61 50%, #ffa39a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.skeleton {
+  background-color: #e2e8f0 !important;
+}
+
+.card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+.restaurant-list {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
